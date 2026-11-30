@@ -1,27 +1,37 @@
-### Hi there 👋
+# Ankit Dani · Portfolio
 
-<!--
-**ankitdani/ankitdani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Personal portfolio site, live at **[ankitdani.github.io](https://ankitdani.github.io/)**.
 
-Here are some ideas to get you started:
+Backend Python developer with 4 years of experience building products from 0 to 1 across voice AI, CRM integrations, healthcare and claims processing, using FastAPI, Django and AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What's on the site
 
-🔭 I’m currently studying Computer Science at Santa Clara University (expecting to graduate in June 2024). 
-<br>
-<br>
-👯 I’m looking to collaborate on developing full-stack applications. Check out my portfolio [here](https://ankitdani.github.io/).
-<br>
-<br>
-⚡ Fun fact: I enjoy dedicating my time to volunteer for causes and non-profit organizations that champion carbon neutrality, strive for net zero emissions and promote eco-friendly initiatives.
+- **About**: summary, core skills and availability
+- **Projects**: selected projects and publications (IEEE, Springer)
+- **Experience**: work history and education
+- **Certifications**: HackerRank, Coursera (AWS), Oracle and Google Kick Start
 
-###### Acknowledgements:
+## Tech
+
+Plain HTML, CSS and JavaScript with no build step, hosted on GitHub Pages. Icons come from [Ionicons](https://ionic.io/ionicons).
+
+```
+index.html           page content
+assets/css/style.css styles and responsive breakpoints
+assets/js/script.js  sidebar toggle and tab navigation
+assets/images/       avatar and project images
+```
+
+## Run locally
+
+Open `index.html` in a browser, or serve the folder:
+
+```bash
+python -m http.server 8000
+```
+
+Then visit http://localhost:8000.
+
+## Credits
+
 Customized by Ankit. Original design by Sadee.
