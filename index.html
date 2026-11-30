@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -21,11 +21,6 @@
       rel="stylesheet"
     />
   </head>
-  <style>
-    body {
-      background-color: white;
-    }
-  </style>
 
   <body>
     <main>
@@ -43,12 +38,12 @@
           <div class="info-content">
             <h1 class="name" title="Ankit Dani">Ankit Dani</h1>
 
-            <p class="title">Software Engineer</p>
-            <p class="title">Conservationist - Go Green !!</p>
+            <p class="title">Software Engineer (Python)</p>
+            <!-- <p class="title">Conservationist - Go Green !!</p> -->
           </div>
 
           <button class="info_more-btn" data-sidebar-btn>
-            <span>Show Contacts</span>
+            <span>Contact me</span>
 
             <ion-icon name="chevron-down"></ion-icon>
           </button>
@@ -66,7 +61,21 @@
               <div class="contact-info">
                 <p class="contact-title">Location</p>
 
-                <address>Santa Clara, California, USA</address>
+                <address>Pune, Maharashtra, India</address>
+              </div>
+            </li>
+
+            <li class="contact-item">
+              <div class="icon-box">
+                <ion-icon name="logo-github"></ion-icon>
+              </div>
+
+              <div class="contact-info">
+                <p class="contact-title">GitHub</p>
+
+                <a href="https://github.com/ankitdani" class="contact-link"
+                  >github.com/ankitdani</a
+                >
               </div>
             </li>
           </ul>
@@ -85,71 +94,57 @@
             <li class="navbar-item">
               <button class="navbar-link" data-nav-link>Projects</button>
             </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Experience</button>
+            </li>
+
+            <li class="navbar-item">
+              <button class="navbar-link" data-nav-link>Certifications</button>
+            </li>
           </ul>
         </nav>
 
         <article class="about active" data-page="about">
           <header>
-            <h2 class="h2 article-title">About me</h2>
+            <h2 class="h2 article-title">About Me</h2>
           </header>
 
           <section class="about-text">
             <p>
-              As a software engineer, my experience spans across multinational
-              corporations to innovative startups. I graduated with a master's
-              degree in computer science from Santa Clara University in June
-              2024. I also hold a Bachelor's degree in Computer Engineering from
-              the University of Pune. I have presented award-winning papers at
-              IEEE and Springer conferences.
+              Backend Python Developer with 4 years of experience building
+              products from 0 to 1 across voice AI, CRM integrations,
+              healthcare and claims processing using FastAPI, Django and AWS.
+              I've migrated legacy systems to microservices, sped up APIs with
+              caching and query optimization, and benchmarked open-source LLMs
+              for self-hosting.
             </p>
 
-            <p>I am a jack of all trades, trying to become a master of one.</p>
+            <ul class="skills-tags">
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>Django</li>
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Java / Spring Boot</li>
+              <li>AWS (Lambda, ECS, S3, API Gateway)</li>
+              <li>Docker</li>
+              <li>Kubernetes</li>
+              <li>Microservices</li>
+              <li>SQL / NoSQL</li>
+              <li>CI/CD (GitHub Actions, Jenkins)</li>
+            </ul>
 
-            <p>
-              Beyond work, I'm someone who loves to make things that help our
-              planet. I really care about keeping the Earth green and reducing
-              pollution. I enjoy building new tech solutions from scratch and
-              solving everyday problems with technology. You can also find me on
-              the Badminton or the Squash court.
+            <p class="availability">
+              Open to Python backend roles in Pune, Hyderabad, Mumbai and
+              Bengaluru. Available to join immediately.
             </p>
 
             <p>
-              Interesting fact -
-              <br />
-              <br />
-              Recently in March 2024, I took a "freakishly accurate" personality
-              test on a website - 16personalities. The results of the tests
-              indicated that my superpowers include being really good at
-              imagining what could be, caring about others, keeping at my goals,
-              and always trying to get better, all while making a positive
-              difference in the world.
+              Outside work, I build tech that helps keep the planet green, and
+              you'll often find me on the badminton or squash court.
             </p>
           </section>
-
-          <section class="service"></section>
-
-          <div class="modal-container" data-modal-container>
-            <div class="overlay" data-overlay></div>
-
-            <section class="testimonials-modal">
-              <button class="modal-close-btn" data-modal-close-btn>
-                <ion-icon name="close-outline"></ion-icon>
-              </button>
-
-              <div class="modal-img-wrapper">
-                <figure class="modal-avatar-box">
-                  <img
-                    src="./assets/images/avatar-1.png"
-                    alt="Daniel lewis"
-                    width="80"
-                    data-modal-img
-                  />
-                </figure>
-
-                <img src="./assets/images/icon-quote.svg" alt="quote icon" />
-              </div>
-            </section>
-          </div>
         </article>
 
         <article class="projects" data-page="projects">
@@ -158,26 +153,6 @@
           </header>
 
           <section class="projects">
-            <ul class="filter-list"></ul>
-
-            <div class="filter-select-box">
-              <button class="filter-select" data-select>
-                <div class="select-value" data-selecct-value>
-                  Select category
-                </div>
-
-                <div class="select-icon">
-                  <ion-icon name="chevron-down"></ion-icon>
-                </div>
-              </button>
-
-              <ul class="select-list">
-                <li class="select-item">
-                  <button data-select-item>All</button>
-                </li>
-              </ul>
-            </div>
-
             <ul class="project-list">
               <li
                 class="project-item active"
@@ -191,7 +166,7 @@
                     </div>
                     <img
                       src="./assets/images/project-9.png"
-                      alt="Talk"
+                      alt="HealthMap"
                       loading="lazy"
                     />
                   </figure>
@@ -218,7 +193,7 @@
                     </div>
                     <img
                       src="./assets/images/project-9.png"
-                      alt="Talk"
+                      alt="URL Shortener"
                       loading="lazy"
                     />
                   </figure>
@@ -244,7 +219,7 @@
                     </div>
                     <img
                       src="./assets/images/project-6.png"
-                      alt="CritiqueCritique"
+                      alt="Critique Critique"
                       loading="lazy"
                     />
                   </figure>
@@ -293,7 +268,7 @@
                     </div>
                     <img
                       src="./assets/images/project-7.png"
-                      alt="Astrosat Deck"
+                      alt="IEEE publication: Optimized Data-Driven System"
                       loading="lazy"
                     />
                   </figure>
@@ -318,7 +293,7 @@
                     </div>
                     <img
                       src="./assets/images/project-1.jpg"
-                      alt="Astrosat Deck"
+                      alt="Springer publication: Large Scale Astronomical Data"
                       loading="lazy"
                     />
                   </figure>
@@ -343,7 +318,7 @@
                     </div>
                     <img
                       src="./assets/images/project-8.jpg"
-                      alt="Astrosat Deck"
+                      alt="Springer publication: Serverless Chat on AWS Lambda"
                       loading="lazy"
                     />
                   </figure>
@@ -355,6 +330,247 @@
                 </a>
               </li>
             </ul>
+          </section>
+        </article>
+
+        <article class="resume" data-page="experience">
+          <header>
+            <h2 class="h2 article-title">Professional Experience</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="briefcase-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Experience</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Software Engineer · Digital 55
+                </h4>
+                <span>Jan 2026 – Oct 2026 · SaaS · Maumee, US</span>
+                <ul class="timeline-text">
+                  <li>
+                    Cut CRM sync delay from 24+ hours to under 1 hour across
+                    100K+ monthly transfers by replacing nightly batches with
+                    event-triggered Celery + Redis syncs.
+                  </li>
+                  <li>
+                    Redesigned the PostgreSQL schema around per-client
+                    settings, so new clients were onboarded in under 4 hours
+                    instead of 4 days.
+                  </li>
+                  <li>
+                    Built a pipeline benchmarking 5+ open-source LLMs on
+                    quality, latency and cost to choose a model for
+                    self-hosting.
+                  </li>
+                </ul>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Software Engineer · Gabriel AI
+                </h4>
+                <span
+                  >Aug 2024 – Aug 2025 · AI voicemail startup · San Francisco,
+                  US</span
+                >
+                <ul class="timeline-text">
+                  <li>
+                    Built a FastAPI, SQS and Lambda pipeline delivering 10K+
+                    AI-generated voicemails a day via ElevenLabs and Telnyx.
+                  </li>
+                  <li>
+                    Lowered API latency by 50%+ and AWS costs by $500+/month
+                    with two-layer caching.
+                  </li>
+                  <li>
+                    Shipped Django REST APIs and WebSocket live updates for
+                    1,000+ users, and cut release time from ~1 hour to under 10
+                    minutes with GitHub Actions.
+                  </li>
+                </ul>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Software Engineer Intern · Hyperlink
+                </h4>
+                <span
+                  >Jul 2023 – Jan 2024 · GPU compute marketplace · San
+                  Francisco, US</span
+                >
+                <ul class="timeline-text">
+                  <li>
+                    Cut page load time by 35% and testing time by 40% with
+                    React profiling and Playwright + Jest tests in CI.
+                  </li>
+                </ul>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">Software Engineer · Ansec</h4>
+                <span>Aug 2020 – Aug 2022 · Pune, India</span>
+                <ul class="timeline-text">
+                  <li>
+                    Cut Django REST API latency by 30% through SQL and viewset
+                    optimization.
+                  </li>
+                  <li>
+                    Split a monolith into Dockerized microservices on ECS and
+                    moved claim processing to Celery + Redis background tasks.
+                  </li>
+                  <li>
+                    Mentored 5+ junior engineers through code reviews and
+                    weekly sessions.
+                  </li>
+                </ul>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Associate Software Engineer · Accenture
+                </h4>
+                <span>Aug 2019 – Jul 2020 · Chennai, India</span>
+                <ul class="timeline-text">
+                  <li>
+                    Migrated legacy C++ ERP modules for a healthcare client
+                    into Python microservices with Django REST Framework.
+                  </li>
+                </ul>
+              </li>
+            </ol>
+          </section>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="book-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Education</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  MS in Computer Science · Santa Clara University
+                </h4>
+                <span>2024</span>
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  BE in Computer Engineering · University of Pune
+                </h4>
+                <span>2019</span>
+              </li>
+            </ol>
+          </section>
+        </article>
+
+        <article class="resume" data-page="certifications">
+          <header>
+            <h2 class="h2 article-title">Certifications</h2>
+          </header>
+
+          <section class="timeline">
+            <div class="title-wrapper">
+              <div class="icon-box">
+                <ion-icon name="ribbon-outline"></ion-icon>
+              </div>
+
+              <h3 class="h3">Licenses &amp; Certifications</h3>
+            </div>
+
+            <ol class="timeline-list">
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  HackerRank SQL (Intermediate) · HackerRank
+                </h4>                <a
+                  class="credential-link"
+                  href="https://www.hackerrank.com/certificates/1d1eb83414e9"
+                  target="_blank"
+                  rel="noopener"
+                  >Show credential</a
+                >
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  HackerRank SQL (Basic) · HackerRank
+                </h4>                <a
+                  class="credential-link"
+                  href="https://www.hackerrank.com/certificates/5321c6ca6f98"
+                  target="_blank"
+                  rel="noopener"
+                  >Show credential</a
+                >
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Oracle Java Explorer · Oracle
+                </h4>              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  Google Kick Start 2021 Round A Competitor · Google
+                </h4>              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  AWS Fundamentals: Addressing Security Risk · Coursera
+                </h4>                <a
+                  class="credential-link"
+                  href="https://www.coursera.org/verify/R4BAUDYUWJRZ"
+                  target="_blank"
+                  rel="noopener"
+                  >Show credential</a
+                >
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  AWS Cloud Technical Essentials · Coursera
+                </h4>                <a
+                  class="credential-link"
+                  href="https://www.coursera.org/verify/V8GQPYC5N8VG"
+                  target="_blank"
+                  rel="noopener"
+                  >Show credential</a
+                >
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  HackerRank Python (Basic) · HackerRank
+                </h4>                <a
+                  class="credential-link"
+                  href="https://www.hackerrank.com/certificates/e831b7a3d7e2"
+                  target="_blank"
+                  rel="noopener"
+                  >Show credential</a
+                >
+              </li>
+
+              <li class="timeline-item">
+                <h4 class="h4 timeline-item-title">
+                  HackerRank Java (Basic) · HackerRank
+                </h4>                <a
+                  class="credential-link"
+                  href="https://www.hackerrank.com/certificates/3f2e29c09287"
+                  target="_blank"
+                  rel="noopener"
+                  >Show credential</a
+                >
+              </li>
+            </ol>
           </section>
         </article>
       </div>
